@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aleksandar Raos | Pianist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="coreCSS.css">
+  <!-- Osnovni SEO -->
+  <meta name="description" content="Aleksandar Raos - profesionalni pijanista iz Srbije sa sedištem u Hamburgu. Informacije o nastupima, obrazovanju, nagradama i kontakt.">
+  <link rel="canonical" href="https://www.vasdomen.com"> <!-- Obavezno stavite vaš pravi domen -->
+  <!-- Open Graph / Društvene mreže (za lep prikaz na Facebook/LinkedIn) -->
+  <meta property="og:title" content="Aleksandar Raos — Pijanista">
+  <meta property="og:description" content="Profesionalni pijanista sa bogatim iskustvom u Nemačkoj i Srbiji.">
+  <meta property="og:image" content="https://www.vasdomen.com/slike/"> <!-- Preporučena veličina 1200x630px -->
+  <meta property="og:url" content="https://www.vasdomen.com">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body data-lang="sr">
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">A. Raos</a>
+  <ul class="nav-links">
+    <li><a href="#about">
+        <span class="lang-sr">O Meni</span>
+        <span class="lang-en">About</span>
+        <span class="lang-de">Über mich</span>
+    </a></li>
+    <li><a href="#education">
+        <span class="lang-sr">Obrazovanje</span>
+        <span class="lang-en">Education</span>
+        <span class="lang-de">Ausbildung</span>
+    </a></li>
+    <li><a href="#awards">
+        <span class="lang-sr">Nagrade</span>
+        <span class="lang-en">Awards</span>
+        <span class="lang-de">Preise</span>
+    </a></li>
+    <li><a href="#performances">
+        <span class="lang-sr">Nastupi</span>
+        <span class="lang-en">Performances</span>
+        <span class="lang-de">Auftritte</span>
+    </a></li>
+    <li><a href="#gallery">
+        <span class="lang-sr">Galerija</span>
+        <span class="lang-en">Gallery</span>
+        <span class="lang-de">Galerie</span>
+    </a></li>
+    <li><a href="#video">
+        <span class="lang-sr">Video</span>
+        <span class="lang-en">Video</span>
+        <span class="lang-de">Video</span>
+    </a></li>
+    <li><a href="#contact">
+        <span class="lang-sr">Kontakt</span>
+        <span class="lang-en">Contact</span>
+        <span class="lang-de">Kontakt</span>
+    </a></li>
+  </ul>
+    <div class="lang-switcher">
+        <button onclick="setLang('sr')" id="btn-sr" class="lang-btn active">SR</button>
+        <button onclick="setLang('en')" id="btn-en" class="lang-btn">EN</button>
+        <button onclick="setLang('de')" id="btn-de" class="lang-btn">DE</button>
+    </div>
+
+  <button class="nav-toggle" id="menuToggle" aria-label="Otvori meni">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMenu()"><span class="lang-sr">O Meni</span><span class="lang-en">About</span><span class="lang-de">Über mich</span></a>
+  <a href="#education" onclick="closeMenu()"><span class="lang-sr">Obrazovanje</span><span class="lang-en">Education</span><span class="lang-de">Ausbildung</span></a>
+  <a href="#awards" onclick="closeMenu()"><span class="lang-sr">Nagrade</span><span class="lang-en">Awards</span><span class="lang-de">Preise</span></a>
+  <a href="#performances" onclick="closeMenu()"><span class="lang-sr">Nastupi</span><span class="lang-en">Performances</span><span class="lang-de">Auftritte</span></a>
+  <a href="#gallery" onclick="closeMenu()"><span class="lang-sr">Galerija</span><span class="lang-en">Gallery</span><span class="lang-de">Galerie</span></a>
+  <a href="#video" onclick="closeMenu()"><span class="lang-sr">Video</span><span class="lang-en">Video</span><span class="lang-de">Video</span></a>
+  <a href="#contact" onclick="closeMenu()"><span class="lang-sr">Kontakt</span><span class="lang-en">Contact</span><span class="lang-de">Kontakt</span></a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+
+  <!-- Kontejner za animirane note -->
+  <div class="notes-container" aria-hidden="true">
+    <div class="note note-1">&#9835;</div> <!-- ♫ -->
+    <div class="note note-2">&#9833;</div> <!-- ♩ -->
+    <div class="note note-3">&#9834;</div> <!-- ♪ -->
+    <div class="note note-4">&#9835;</div> <!-- ♫ -->
+    <div class="note note-5">&#9834;</div> <!-- ♪ -->
+    <div class="note note-6">&#9833;</div> <!-- ♩ -->
+  </div>
+
+  <p class="hero-eyebrow">
+      <span class="lang-sr">Pijanista &nbsp;·&nbsp; Hamburg &amp; Srbija</span>
+      <span class="lang-en">Pianist &nbsp;·&nbsp; Hamburg &amp; Serbia</span>
+      <span class="lang-de">Pianist &nbsp;·&nbsp; Hamburg &amp; Serbien</span>
+  </p>
+  <h1 class="hero-name">Aleksandar<br><em>Raos</em></h1>
+  <div class="hero-divider"></div>
+  <p class="hero-subtitle">Konzertexamen · Hochschule für Musik und Theater Hamburg</p>
+
+  <div class="hero-cta">
+    <a href="#about" class="btn-gold">
+        <span class="lang-sr">Upoznajte me</span><span class="lang-en">Meet Me</span><span class="lang-de">Über mich</span>
+    </a>
+    <a href="#contact" class="btn-outline">
+        <span class="lang-sr">Kontakt</span><span class="lang-en">Contact</span><span class="lang-de">Kontakt</span>
+    </a>
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-wrap reveal">
+        <div class="about-image-placeholder">
+          <div class="ph-icon">
+            <img src="slike/Photo Aleksandar Raos.jpg" alt="Aleksandar Raos">
+          </div>
+        </div>
+        <div class="about-image-gold-border"></div>
+      </div>
+      <div class="about-text reveal">
+        
+        <div class="title-rule"></div>
+
+        <!-- SR BIOGRAPHY -->
+        <div class="lang-sr">
+            <p>Aleksandar Raos rođen je 1998. godine u Nišu, Srbija. Muzičko obrazovanje počeo je sa šest godina na klavirskom odseku, u klasi profesorke Ksenije Vukić, a svoju profesionalnu posvećenost muzici iskazao je nastavkom školovanja u istoj klasi.</p>
+            <p>Nakon master studija završenih sa posebnom pohvalom <em>„Diploma summa cum laude"</em>, upisao je prestižne Konzertexamen studije na Hochschule für Musik und Theater u Hamburgu, u klasi čuvenog profesora Aleksandra Madžara, koje je okrunio premijernim izvođenjem Trećeg klavirskog koncerta Sergeja Rahmanjinova sa Hamburškim simfonijskim orkestrom.</p>
+            <p>Aleksandar je stipendista Fonda za mlade talente Vlade Republike Srbije i izabranik fondacije Yehudi Menuhin — <em>Live Music Now</em>.</p>
+        </div>
+
+        <!-- EN BIOGRAPHY -->
+        <div class="lang-en">
+            <p>Aleksandar Raos was born in 1998 in Niš, Serbia. He began his musical education at the age of six in the class of Professor Ksenija Vukić. Deciding to pursue music professionally, he continued his secondary education at the same institution and under the same mentorship.</p>
+            <p>He graduated his Master’s studies with the prestigious <em>Diploma Summa Cum Laude</em>. Following this, in 2019, he began his Konzertexamen studies at the University of Music and Theatre Hamburg in the class of Professor Aleksandar Madžar, successfully completing them with a premiere performance of Sergei Rachmaninoff’s Piano Concerto No. 3 with the Hamburg Symphony Orchestra.</p>
+            <p>Aleksandar is a scholar of the Fund for Young Talents of the Government of the Republic of Serbia and the Yehudi Menuhin <em>Live Music Now</em> foundation.</p>
+        </div>
+
+        <!-- DE BIOGRAPHY -->
+        <div class="lang-de">
+            <p>Aleksandar Raos wurde 1998 in Niš, Serbien, geboren. Seinen ersten Klavierunterricht erhielt er im Alter von sechs Jahren bei Prof. Ksenija Vukić. Mit dem Entschluss, die Musik zu seinem Beruf zu machen, setzte er seine Ausbildung am selben Institut fort.</p>
+            <p>Sein Masterstudium schloss er mit der besonderen Auszeichnung <em>„Diploma Summa Cum Laude“</em> ab. Im Jahr 2019 nahm er sein Konzertexamen-Studium an der Hochschule für Musik und Theater Hamburg in der Klasse von Prof. Aleksandar Madžar auf. Dieses schloss er erfolgreich mit der Erstaufführung von Sergej Rachmaninows 3. Klavierkonzert in Zusammenarbeit mit den Hamburger Symphonikern ab.</p>
+            <p>Aleksandar Raos ist Stipendiat des Fonds für junge Talente der Republik Serbien und der Stiftung Yehudi Menuhin <em>Live Music Now</em>.</p>
+        </div>
+
+        <div class="stat-row">
+          <div class="stat">
+            <span class="stat-num">30+</span>
+            <span class="stat-label">
+                <span class="lang-sr">Nagrada</span><span class="lang-en">Awards</span><span class="lang-de">Preise</span>
+            </span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">10+</span>
+            <span class="stat-label">
+                <span class="lang-sr">Zemalja</span>
+                <span class="lang-en">Countries</span>
+                <span class="lang-de">Länder</span>
+            </span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">50+</span>
+            <span class="stat-label">
+                <span class="lang-sr">Koncerata</span>
+                <span class="lang-en">Concerts</span>
+                <span class="lang-de">Konzerte</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">
+        <span class="lang-sr"><i>Obrazovanje</i></span>
+          <span class="lang-en">,<i>Education</i></span>
+          <span class="lang-de"><i>Ausbildung</i></span>
+      </h2>
+      <div class="title-rule"></div>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">2004 – 2014</div>
+        <h3 class="timeline-title">
+            <span class="lang-sr">Osnovno i srednje muzičko obrazovanje</span>
+            <span class="lang-en">Primary and Secondary Musical Education</span>
+            <span class="lang-de">Grund- und Mittelschule für Musik</span>
+        </h3>
+        <p class="timeline-place">
+            <span class="lang-sr">Muzička škola, Niš — klasa prof. Ksenija Vukić</span>
+            <span class="lang-en">Music School, Niš — Prof. Ksenija Vukić</span>
+            <span class="lang-de">Musikschule, Niš — Klasse Prof. Ksenija Vukić</span>
+        </p>
+        
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">2014 – 2017</div>
+        <h3 class="timeline-title">
+            <span class="lang-sr">Osnovne akademske studije — Klavir</span>
+            <span class="lang-en">Undergraduate Studies — Piano</span>
+            <span class="lang-de">Bachelorstudium — Klavier</span>
+        </h3>
+        <p class="timeline-place">
+            <span class="lang-sr">Fakultet umetnosti, Univerzitet u Nišu — klasa prof. Aleksandar Serdar</span>
+            <span class="lang-en">Faculty of Arts, University of Niš — Prof. Aleksandar Serdar</span>
+            <span class="lang-de">Fakultät der Künste, Universität Niš — Klasse Prof. Aleksandar Serdar</span>
+        </p>
+        <span class="badge">
+            <span class="lang-sr">Odlikovani diplomirani student</span>
+            <span class="lang-en">Top Graduate</span>
+            <span class="lang-de">Jahrgangsbester</span>
+        </span>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">2017 – 2020</div>
+        <h3 class="timeline-title">
+            <span class="lang-sr">Master studije</span>
+            <span class="lang-en">Master's Studies</span>
+            <span class="lang-de">Masterstudium</span>
+        </h3>
+        <p class="timeline-place">
+            <span class="lang-sr">Fakultet umetnosti Niš &amp; Muzička akademija Ljubljana — klasa prof. Aleksandar Serdar</span>
+            <span class="lang-en">Faculty of Arts Niš &amp; Academy of Music Ljubljana — Prof. Aleksandar Serdar</span>
+            <span class="lang-de">Fakultät der Künste Niš &amp; Musikakademie Ljubljana — Prof. Aleksandar Serdar</span>
+        </p>
+        <span class="badge">Diploma summa cum laude</span>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-year">
+            <span class="lang-sr">2019 – danas</span>
+            <span class="lang-en">2019 – present</span>
+            <span class="lang-de">2019 – heute</span>
+        </div>
+        <h3 class="timeline-title">Konzertexamen</h3>
+        <p class="timeline-place">Hochschule für Musik und Theater Hamburg — <span class="lang-sr">klasa prof.</span>
+          <span class="lang-en">Class of Prof.</span>
+          <span class="lang-de">Klasse Prof.</span> Aleksandar Madžar</p>
+        <p class="timeline-desc">
+            <span class="lang-sr">Najviši nivo muzičkog obrazovanja u Nemačkoj.</span>
+            <span class="lang-en">Highest level of music education in Germany.</span>
+            <span class="lang-de">Höchste musikalische Ausbildung in Deutschland.</span>
+        </p>
+        <span class="badge">Konzertexamen</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section id="awards">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">
+          <span class="lang-sr">Nagrade i priznanja</span>
+          <span class="lang-en">Awards and Recognitions</span>
+          <span class="lang-de">Wettbewerbe und Auszeichnungen</span>
+      </p>
+      <h2 class="section-title">
+          <span class="lang-sr">30+ <em>nagrada</em></span>
+          <span class="lang-en">30+ <em>Awards</em></span>
+          <span class="lang-de">30+ <em>Preise</em></span>
+      </h2>
+      <div class="title-rule"></div>
+      <p class="awards-intro">
+          <span class="lang-sr">Aleksandar je učestvovao na brojnim domaćim i međunarodnim takmičenjima. Među istaknutim nagradama i laureatstvima nalaze se:</span>
+          <span class="lang-en">Aleksandar has participated in numerous national and international competitions. Among his notable awards and accolades are:</span>
+          <span class="lang-de">Aleksandar hat an zahlreichen nationalen und internationalen Wettbewerben teilgenommen. Zu seinen bedeutenden Auszeichnungen und Preisen gehören:</span>
+      </p>
+    </div>
+    
+    <div class="awards-grid reveal">
+      <div class="award-item">
+        <span class="award-year">2009</span>
+        <div class="award-text">
+            <strong class="lang-sr">Laureat Republičkog takmičenja</strong>
+            <strong class="lang-en">Laureate, National Competition</strong>
+            <strong class="lang-de">Preisträger, Nationaler Wettbewerb</strong>
+            <span class="lang-sr">Muzičkih i baletskih škola Srbije</span>
+            <span class="lang-en">of Music and Ballet Schools of Serbia</span>
+            <span class="lang-de">der Musik- und Ballettschulen Serbiens</span>
+        </div>
+      </div>
+      <div class="award-item">
+        <span class="award-year">2012</span>
+        <div class="award-text">
+            <strong class="lang-sr">I nagrada - „Città di Gorizia"</strong>
+            <strong class="lang-en">First Prize - "Città di Gorizia"</strong>
+            <strong class="lang-de">1. Preis - „Città di Gorizia“</strong>
+            <span class="lang-sr">Gorica, Italija</span>
+            <span class="lang-en">Gorizia, Italy</span>
+            <span class="lang-de">Gorizia, Italien</span>
+        </div>
+      </div>
+      <div class="award-item">
+        <span class="award-year">2014</span>
+        <div class="award-text">
+            <strong class="lang-sr">Laureat Međunarodnog takmičenja mladih pijanista</strong>
+            <strong class="lang-en">Laureate, International Competition for Young Pianists</strong>
+            <strong class="lang-de">Preisträger, Internationaler Wettbewerb für junge Pianisten</strong>
+            Niš
+        </div>
+      </div>
+      <div class="award-item">
+        <span class="award-year">2015</span>
+        <div class="award-text">
+            <strong class="lang-sr">Laureat VI Memorijala dr Vojislav Vučković</strong>
+            <strong class="lang-en">Laureate, 6th Memorial Dr. Vojislav Vučković</strong>
+            <strong class="lang-de">Preisträger, VI. Memorial Dr. Vojislav Vučković</strong>
+            <span class="lang-sr">Beograd</span><span class="lang-en">Belgrade</span><span class="lang-de">Belgrad</span>
+        </div>
+      </div>
+       <div class="award-item">
+        <span class="award-year">2015</span>
+        <div class="award-text">
+            <strong class="lang-sr">Laureat VII Međunarodnog takmičenja „Davorin Jenko", Beograd, 2015.</strong>
+            <strong class="lang-en">Laureate, 7th International piano competition „Davorin Jenko", Belgrade, 2015.</strong>
+            <strong class="lang-de">Preisträger des XII. Internationalen Wettbewerbs „Davorin Jenko“, Belgrad, 2015.</strong>
+            <span class="lang-sr">Beograd</span><span class="lang-en">Belgrade</span><span class="lang-de">Belgrad</span>
+        </div>
+      </div>
+      <div class="award-item">
+        <span class="award-year">2016</span>
+        <div class="award-text">
+            <strong class="lang-sr">Laureat Međunarodnog takmičenja „Giuliano Pecar"</strong>
+            <strong class="lang-en">Laureate, International Competition "Giuliano Pecar"</strong>
+            <strong class="lang-de">Preisträger, Internationaler Wettbewerb „Giuliano Pecar“</strong>
+            <span class="lang-sr">Gorica, Italija — kategorija D</span>
+            <span class="lang-en">Gorizia, Italy — Category D</span>
+            <span class="lang-de">Gorizia, Italien — Kategorie D</span>
+        </div>
+     </div>
+     <div class="award-item">
+        <span class="award-year">2016</span>
+        <div class="award-text">
+            <strong class="lang-sr">Polufinalista Međunarodnog klavirskog takmičenja „Rina Sala Gallo“, Monca, Italija, 2016.</strong>
+            <strong class="lang-en">Semifinalist of the "Rina Sala Gallo" International Piano Competition, Monza, Italy, 2016.</strong>
+            <strong class="lang-de">Semifinalist des Internationalen Klavierwettbewerbs „Rina Sala Gallo“, Monza, Italien, 2016.</strong>
+            <span class="lang-sr">Gorica, Italija — kategorija D</span>
+            <span class="lang-en">Gorizia, Italy — Category D</span>
+            <span class="lang-de">Gorizia, Italien — Kategorie D</span>
+        </div>
+     </div>
+     <div class="award-item">
+        <span class="award-year">2016</span>
+        <div class="award-text">
+            <strong class="lang-sr">Polufinalista Međunarodnog klavirskog takmičenja u Etlingenu, Nemačka, 2016.</strong>
+            <strong class="lang-en">Semifinalist of the Ettlingen International Piano Competition, Germany, 2016.</strong>
+            <strong class="lang-de">Semifinalist des Internationalen Klavierwettbewerbs Ettlingen, Deutschland, 2016.</strong>
+            Hamburg
+        </div>
+      </div>
+      <div class="award-item">
+        <span class="award-year">2018</span>
+        <div class="award-text">
+            <strong class="lang-sr">II nagrada (I nije dodeljena) — „Svetislav Stančić"</strong>
+            <strong class="lang-en">Second Prize (First not awarded) — "Svetislav Stančić"</strong>
+            <strong class="lang-de">2. Preis (bei nicht vergebenem 1. Preis) — „Svetislav Stančić"</strong>
+            <span class="lang-sr">Zagreb, Hrvatska</span><span class="lang-en">Zagreb, Croatia</span><span class="lang-de">Zagreb, Kroatien</span>
+        </div>
+      </div>
+      <div class="award-item">
+        <span class="award-year">2020</span>
+        <div class="award-text">
+            <strong class="lang-sr">Laureat konkursa Fondacije Elise Meyer</strong>
+            <strong class="lang-en">Laureate, Elise Meyer Foundation Competition</strong>
+            <strong class="lang-de">Preisträger des Wettbewerbs der Elise-Meyer-Stiftung</strong>
+            Hamburg
+        </div>
+      </div>
+      <div class="award-item">
+        <span class="award-year"></span>
+        <div class="award-text">
+            <strong class="lang-sr"></strong>
+            <strong class="lang-en"></strong>
+            <strong class="lang-de"></strong>
+        </div>
+      </div>
+      <div class="award-item">
+        <span class="award-year"></span>
+        <div class="award-text">
+            <strong class="lang-sr"></strong>
+            <strong class="lang-en"></strong>
+            <strong class="lang-de"></strong>
+        </div>
+      </div>
+    </div>
+    <p class="reveal" style="margin-top:2rem; font-style:italic; color:var(--muted); font-size:0.9rem;">
+        <span class="lang-sr">Dobitnik je i brojnih nagrada, priznanja i pohvala Grada Niša, opštine Medijana, Fondacije „Sveta Petka" i drugih institucija.</span>
+        <span class="lang-en">In addition to these awards, Aleksandar has received numerous honors from the City of Niš, the Medijana Municipality, and the "Sveta Petka" Foundation.</span>
+        <span class="lang-de">Zudem ist er Träger zahlreicher Anerkennungen der Stadt Niš, der Gemeinde Medijana sowie der Stiftung „Sveta Petka“.</span>
+    </p>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<div class="quote-section reveal">
+  <p class="quote-text">
+      <span class="lang-sr">Muzika je jedini način da se dotakne ono što reči ne mogu iskazati.</span>
+      <span class="lang-en">Music is the only way to touch that which words cannot express.</span>
+      <span class="lang-de">Musik ist der einzige Weg, das zu berühren, was Worte nicht ausdrücken können.</span>
+  </p>
+  <p class="quote-attr">Aleksandar Raos</p>
+</div>
+
+<!-- PERFORMANCES -->
+<section id="performances">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">
+          <span class="lang-sr">Nastupi i koncerti</span>
+          <span class="lang-en">Performance Highlights</span>
+          <span class="lang-de">Künstlerisches Wirken</span>
+      </p>
+      <h2 class="section-title">
+          <span class="lang-sr">Odabrani<br><em>koncerti</em></span>
+          <span class="lang-en">Selected<br><em>Concerts</em></span>
+          <span class="lang-de">Ausgewählte<br><em>Konzerte</em></span>
+      </h2>
+      <div class="title-rule"></div>
+    </div>
+
+    <div class="perf-list">
+      <div class="perf-item reveal">
+        <div class="perf-venue">Hamburg, 2025</div>
+        <h3 class="perf-title">
+            <span class="lang-sr">Schumann — Klavirski koncert u a-molu, op. 54</span>
+            <span class="lang-en">Schumann — Piano Concerto in A minor, Op. 54</span>
+            <span class="lang-de">Schumann — Klavierkonzert in a-Moll, op. 54</span>
+        </h3>
+        <p class="perf-detail">
+            <span class="lang-sr">Ernst Deutsch Teatar · Hamburger Ärzteorchester · dirigent: Tilo Žak</span>
+            <span class="lang-en">Ernst Deutsch Theater · Hamburger Ärzteorchester · Maestro Thilo Jaques</span>
+            <span class="lang-de">Ernst Deutsch Theater · Hamburger Ärzteorchester · Leitung: Thilo Jaques</span>
+        </p>
+      </div>
+      <div class="perf-item reveal">
+        <div class="perf-venue">Hamburg, 2025</div>
+        <h3 class="perf-title">
+            <span class="lang-sr">19. Međunarodni festival Mendelssohn Summer School</span>
+            <span class="lang-en">19th Mendelssohn Summer School</span>
+            <span class="lang-de">19. Mendelssohn Summer School</span>
+        </h3>
+        <p class="perf-detail">
+            <span class="lang-sr">Kamerna muzika · mentori: Oliver Triendl, Annika Treutler, Diana Ketler</span>
+            <span class="lang-en">Chamber Music · mentors: Oliver Triendl, Annika Treutler, Diana Ketler</span>
+            <span class="lang-de">Kammermusik · Dozenten: Oliver Triendl, Annika Treutler, Diana Ketler</span>
+        </p>
+      </div>
+      <div class="perf-item reveal">
+        <div class="perf-venue">Hamburg, 2026</div>
+        <h3 class="perf-title">
+            <span class="lang-sr">Večernji koncert — ICMC 2026</span>
+            <span class="lang-en">Evening Concert — ICMC 2026</span>
+            <span class="lang-de">Abendkonzert — ICMC 2026</span>
+        </h3>
+        <p class="perf-detail">The International Computer Music Conference · Ligeti Zentrum, Hamburg</p>
+      </div>
+      <div class="perf-item reveal">
+        <div class="perf-venue">Hamburg — TONALi Saal</div>
+        <h3 class="perf-title">
+            <span class="lang-sr">Premijerni recital u TONALi sali</span>
+            <span class="lang-en">Premiere Recital at TONALi Saal</span>
+            <span class="lang-de">Premierenkonzert im TONALi Saal</span>
+        </h3>
+        <p class="perf-detail">
+            <span class="lang-sr">Sa violinistom Dušanom Joksićem · pokrovitelj: Fondacija Fernsehturm Hamburg Aufwärts</span>
+            <span class="lang-en">With violinist Dušan Joksić · sponsored by Fernsehturm Hamburg Aufwärts</span>
+            <span class="lang-de">Mit Violinist Dušan Joksić · gefördert durch die Stiftung Fernsehturm Hamburg Aufwärts</span>
+        </p>
+      </div>
+      <div class="perf-item reveal">
+        <div class="perf-venue">Hamburg — Ernst Barlach Haus</div>
+        <h3 class="perf-title">
+            <span class="lang-sr">Klavirski kvartet Xilin Wanga</span>
+            <span class="lang-en">Piano Quartet by Xilin Wang</span>
+            <span class="lang-de">Klavierquartett von Xilin Wang</span>
+        </h3>
+        <p class="perf-detail">
+            <span class="lang-sr">Savremena muzika · kineskog kompozitora</span>
+            <span class="lang-en">Contemporary music · Chinese composer</span>
+            <span class="lang-de">Zeitgenössische Musik · chinesischen Komponisten</span>
+        </p>
+      </div>
+      <div class="perf-item reveal">
+        <div class="perf-venue">Hamburg</div>
+        <h3 class="perf-title">
+            <span class="lang-sr">Rahmaninov — Treći klavirski koncert</span>
+            <span class="lang-en">Rachmaninoff — Piano Concerto No. 3</span>
+            <span class="lang-de">Rachmaninow — 3. Klavierkonzert</span>
+        </h3>
+        <p class="perf-detail">
+            <span class="lang-sr">Premijerno izvođenje · Hamburger Symphoniker</span>
+            <span class="lang-en">Premiere performance · Hamburger Symphoniker</span>
+            <span class="lang-de">Erstaufführung · Hamburger Symphoniker</span>
+        </p>
+      </div>
+      <div class="perf-item reveal">
+        <div class="perf-venue">
+            <span class="lang-sr">Srbija — Kolarčeva zadužbina / SANU / Sava Centar</span>
+            <span class="lang-en">Serbia — Kolarac / SANU / Sava Centar</span>
+            <span class="lang-de">Serbien — Kolarac-Stiftung / SANU / Sava Centar</span>
+        </div>
+        <h3 class="perf-title">
+            <span class="lang-sr">Koncerti u Beogradu</span>
+            <span class="lang-en">Concerts in Belgrade</span>
+            <span class="lang-de">Konzerte in Belgrad</span>
+        </h3>
+        <p class="perf-detail">
+            <span class="lang-sr">Solistički nastupi na najznačajnijim scenama u zemlji.</span>
+            <span class="lang-en">Solo performances at the most significant venues in the country.</span>
+            <span class="lang-de">Solokonzerte auf den bedeutendsten Bühnen des Landes.</span>
+        </p>
+      </div>
+      <div class="perf-item reveal">
+        <div class="perf-venue">Masterclasses</div>
+        <h3 class="perf-title">
+            <span class="lang-sr">Majstorski kursevi</span>
+            <span class="lang-en">Masterclasses</span>
+            <span class="lang-de">Meisterkurse</span>
+        </h3>
+        <p class="perf-detail">
+            Hinko Haas, Bernd Goetzke, Yurij Kot, Grigory Gruzman, Kemal Gekić, Stephen Kovacevich, Konstantin Lifschitz, Klaus Hellwig, Sergey Babayan, Milana Chernyavska.
+        </p>
+      </div>
+    </div>
+
+    <div class="orch-section reveal">
+      <p class="section-label" style="margin-bottom:1.2rem;">
+          <span class="lang-sr">Saradnja sa orkestrima</span>
+          <span class="lang-en">Orchestral Collaborations</span>
+          <span class="lang-de">Zusammenarbeit mit Orchestern</span>
+      </p>
+      <div class="orch-list">
+        <span class="orch-tag">Hamburger Symphoniker</span>
+        <span class="orch-tag">Hamburger Ärzteorchester</span>
+        <span class="orch-tag">
+            <span class="lang-sr">Orkestar Radio Beograda</span>
+            <span class="lang-en">Radio Belgrade Orchestra</span>
+            <span class="lang-de">Radio-Orchester Belgrad</span>
+        </span>
+        <span class="orch-tag">
+            <span class="lang-sr">Zagrebački Radio Orkestar</span>
+            <span class="lang-en">Zagreb Radio Orchestra</span>
+            <span class="lang-de">Radio-Orchester Zagreb</span>
+        </span>
+        <span class="orch-tag">
+            <span class="lang-sr">Kamerni orkestri+</span>
+            <span class="lang-en">Chamber Orchestras+</span>
+            <span class="lang-de">Kammerorchester+</span>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">
+          <span class="lang-sr"><i>Galerija</i></span>
+          <span class="lang-en"><i>Gallery</i></span>
+          <span class="lang-de"><i>Galerie</i></span>
+      </h2>
+      <div class="title-rule"></div>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-cell reveal">
+        <div class="gallery-ph">
+          <img src="slike/1.1.jpg" alt="">
+        </div>
+        <div class="gallery-overlay"></div>
+      </div>
+      <div class="gallery-cell reveal">
+        <div class="gallery-ph">
+          <img src="slike/1.jpg" alt="">
+        </div>
+        <div class="gallery-overlay"></div>
+      </div>
+      <div class="gallery-cell reveal">
+        <div class="gallery-ph">
+          <img src="slike/9.jpg" alt="">
+        </div>
+        <div class="gallery-overlay"></div>
+      </div>
+
+      <div class="gallery-cell reveal vertical-cell">
+        <div class="gallery-ph" id="portrait">
+          <img src="slike/portrait.jpg" alt="">
+        </div>
+        <div class="gallery-overlay"></div>
+      </div>
+      
+      <div class="gallery-cell reveal vertical-cell">
+        <div class="gallery-ph">
+          <img src="slike/hhh.jpg" alt="">
+        </div>
+        <div class="gallery-overlay"></div>
+      </div>
+
+      <div class="gallery-cell reveal">
+        <div class="gallery-ph">
+          <img src="slike/viber_image_2022-05-03_23-49-08-049.jpg" alt="">
+        </div>
+        <div class="gallery-overlay"></div>
+      </div>
+      <div class="gallery-cell reveal">
+        <div class="gallery-ph">
+          <img src="slike/viber_image_2022-05-03_23-52-12-726.jpg" alt="">
+        </div>
+        <div class="gallery-overlay"></div>
+      </div>
+      <div class="gallery-cell reveal">
+        <div class="gallery-ph">
+          <img src="slike/14.jpg" alt="">
+        </div>
+        <div class="gallery-overlay"></div>
+      </div>
+      <div class="gallery-cell reveal">
+        <div class="gallery-ph">
+          <img src="slike/duks.jpg" alt="">
+        </div>
+        <div class="gallery-overlay"></div>
+      </div>
+      <div class="gallery-cell reveal">
+        <div class="gallery-ph">
+          <img src="slike/orkestar.jpg" alt="">
+        </div>
+        <div class="gallery-overlay"></div>
+      </div>
+      
+      <div class="gallery-cell reveal vertical-cell">
+        <div class="gallery-ph">
+          <img src="slike/ggg.jpg" alt="">
+        </div>
+        <div class="gallery-overlay"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section id="video">
+  <div class="container" style="text-align: center; padding: 80px 20px;">
+    <div class="reveal">
+      <p class="section-label">
+        <span class="lang-sr">Video Arhiva</span>
+        <span class="lang-en">Video Archive</span>
+        <span class="lang-de">Videoarchiv</span>
+      </p>
+      <h2 class="section-title" style="margin-bottom: 40px;">
+          <span class="lang-sr"><em>Slušajte</em> nastupe na YouTube-u</span>
+          <span class="lang-en"><em>Listen</em> on YouTube</span>
+          <span class="lang-de"><em>Hören Sie</em> auf YouTube</span>
+      </h2>
+      
+      <a href="https://www.youtube.com/@aleksandarraos5875" target="_blank" class="mega-yt-btn">
+          <span class="lang-sr">Posetite YouTube Kanal</span>
+          <span class="lang-en">Visit YouTube Channel</span>
+          <span class="lang-de">YouTube-Kanal besuchen</span>
+      </a>
+      
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        
+        <h2 class="section-title reveal">
+            <span class="lang-sr"><i>Kontakt</i><br></span>
+            <span class="lang-en"><i>Contact</i></span>
+            <span class="lang-de"><i>Kontakt</i><br></span>
+        </h2>
+        <div class="title-rule reveal"></div>
+        <div class="contact-item reveal">
+          <div class="contact-icon">✉</div>
+          <div>
+            <div class="contact-info-label">Email</div>
+            <div class="contact-info-val"><a href="mailto:aleksandar.raos@email.com">aleksandar.raos@email.com</a></div>
+          </div>
+        </div>
+        <div class="contact-item reveal">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-info-label">
+                <span class="lang-sr">Lokacija</span><span class="lang-en">Location</span><span class="lang-de">Standort</span>
+            </div>
+            <div class="contact-info-val">
+                <span class="lang-sr">Hamburg, Nemačka &amp; Niš, Srbija</span>
+                <span class="lang-en">Hamburg, Germany &amp; Niš, Serbia</span>
+                <span class="lang-de">Hamburg, Deutschland &amp; Niš, Serbien</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <p class="social-heading">
+            <span class="lang-sr">Pratite me</span>
+            <span class="lang-en">Follow Me</span>
+            <span class="lang-de">Folgen Sie mir</span>
+        </p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/alex_der_raos/" target="_blank" rel="noopener" class="social-link">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            <span class="social-link-name">Instagram</span>
+            <span>@alex_der_raos</span>
+          </a>
+
+          <a href="https://www.facebook.com/aleksandar.raos/" target="_blank" rel="noopener" class="social-link">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+            <span class="social-link-name">Facebook</span>
+            <span>aleksandar.raos</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/aleksandar-raos-b73b62321/" target="_blank" rel="noopener" class="social-link">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+            <span class="social-link-name">LinkedIn</span>
+            <span>aleksandar-raos</span>
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-name">
+      <span class="lang-sr">Aleksandar Raos — Pijanista</span>
+      <span class="lang-en">Aleksandar Raos — Pianist</span>
+      <span class="lang-de">Aleksandar Raos — Pianist</span>
+  </span>
+  <span class="footer-copy">
+      <span class="lang-sr">© 2025 Aleksandar Raos. Sva prava zadržana.</span>
+      <span class="lang-en">© 2025 Aleksandar Raos. All rights reserved.</span>
+      <span class="lang-de">© 2025 Aleksandar Raos. Alle Rechte vorbehalten.</span>
+  </span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
